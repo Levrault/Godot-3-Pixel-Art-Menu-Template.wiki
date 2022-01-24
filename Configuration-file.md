@@ -1,5 +1,3 @@
-# Configuration file
-
 All configuration files are in the `engine` folder
 
 
