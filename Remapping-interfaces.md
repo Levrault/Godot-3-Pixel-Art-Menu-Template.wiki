@@ -1,8 +1,4 @@
-# Remapping interfaces
-
-
-
-## Fields
+## Input and gamepad Fields
 
 
 
