@@ -1,5 +1,3 @@
-# Project settings
+## For Pixel art
 
-Pixel art
-
-3D or hight res gaame
+## For 3D or hight res game
