@@ -1,5 +1,3 @@
-# Godot guidelines
-
 This section contains all the articles that help me create my codebase. 
 
 ## GDscript
