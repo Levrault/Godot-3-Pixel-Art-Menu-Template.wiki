@@ -4,9 +4,11 @@ Here a quick step by step guide to create a new page settings with fields
 
 Create a new Inherited scene based on SettingsPageTemplate by cliquing on `Scene > New Inherited Scene` and select `res://src/UI/Settings/SettingsPageTemplate.tscn`
 
-Find a new signiffiant name for your name and save it inside `res://src/UI/Settings/Page/`
+Find a new signifiant name for your name and save it inside `res://src/UI/Settings/Page/`
 
 ![name_inherited_scene.png](./img/step_by_step/name_inherited_scene.png)
+
+Setup the breadcrumbs node `Scene > Wrapper > Breadcrumb` e.g. Settings > Demo in our case
 
 ## Add your scene to the game
 
