@@ -6,7 +6,7 @@ Create a new Inherited scene based on SettingsPageTemplate by cliquing on `Scene
 
 Find a new signiffiant name for your name and save it inside `res://src/UI/Settings/Page/`
 
-![name_inherited_scene.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/name_inherited_scene.png)
+![name_inherited_scene.png](./img/step_by_step/name_inherited_scene.png)
 
 ## Add your scene to the game
 
@@ -14,7 +14,7 @@ Open `res://src/UI/MainMenu.tscn`
 
 Add your scene just before `MenuTransition` and hide it
 
-![add_scene.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/add_scene.png)
+![add_scene.png](./img/step_by_step/add_scene.png)
 
 Open `res://src/UI/Settings/SettingsListPage.tscn`
 
@@ -24,7 +24,7 @@ Setting it up to navigate to your new scene. Check Interface **layout and naviga
 
 `tldr; Put the name of your new scene at navigate to`
 
-![navigation_button.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/navigation_button.png)
+![navigation_button.png](./img/step_by_step/navigation_button.png)
 
 ## Prepare engine.cfg
 
@@ -103,7 +103,7 @@ If you think the content will not fit the screen height, add a the scene `Scroll
 
 Set `VBoxContainer` 's horizontal size flags to `Fill` and `Expand`
 
-![scroll_content.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/scroll_content.png)
+![scroll_content.png](./img/step_by_step/scroll_content.png)
 
 ## Setting up the Form node
 
@@ -115,21 +115,21 @@ Check the **Form node documentation** to know more.
 
 - Section title: Used by reset to default to show a custom reset to default dialog
 
-![form.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/form.png)
+![form.png](./img/step_by_step/form.png)
 
 ## Add a fieldset
 
 Instanciate a new `res://src/UI/Settings/Fields/FieldSet.tscn` as a child of `VboxContainer`
 
-![new_fieldset.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/new_fieldset.png)
+![new_fieldset.png](./img/step_by_step/new_fieldset.png)
 
 `To make it easier to maintains, I always name my Fieldset, the same name as my field. My field is named based on the engine.cfg key`
 
 Right click on the Fieldset and make his children editable
 
-![fieldset_editable_children.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/fieldset_editable_children.png)
+![fieldset_editable_children.png](./img/step_by_step/fieldset_editable_children.png)
 
-![fieldset_editable_children_preview.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/fieldset_editable_children_preview.png)
+![fieldset_editable_children_preview.png](./img/step_by_step/fieldset_editable_children_preview.png)
 
 ## Add a new field
 
@@ -137,11 +137,11 @@ Let's said we want to add a new slider (it's the same for every other fields)
 
 Add a new label as child of `Fieldset > FieldContainer`. Set his horizontal size flags to `Fill` and `Expand`. Wrote the futur field name or his associated translation key.
 
-![label_params.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/label_params.png)
+![label_params.png](./img/step_by_step/label_params.png)
 
 Instanciate a new `res://src/UI/Settings/Fields/SliderField.tscn` as child of `Fieldset > FieldContainer` 
 
-![new_slider_field.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/new_slider_field.png)
+![new_slider_field.png](./img/step_by_step/new_slider_field.png)
 
 Now setup all the exported variables
 
@@ -151,7 +151,7 @@ Friendly reminder
 
 - `description` the accessible description, because sometime, the user doesn't have the background to understand some settings
 
-![setup_slider.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/setup_slider.png)
+![setup_slider.png](./img/step_by_step/setup_slider.png)
 
 
 
@@ -163,7 +163,7 @@ Add a new `Node` as a child of your new field, rename it to `Updater` and attach
 
 
 
-![updater.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/updater.png)
+![updater.png](./img/step_by_step/updater.png)
 
 
 
@@ -177,10 +177,10 @@ To add an new fieeld, just duplicate the previous `Fieldset` and delete the `Sli
 
 
 
-![final.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/final.png)
+![final.png](./img/step_by_step/final.png)
 
 
 
 `don't forgot to setup the default focused field on navigation`
 
-![focus_node.png](/Users/lflangis/Devs/Godot-Menu-Template.wiki/img/step_by_step/focus_node.png)
+![focus_node.png](./img/step_by_step/focus_node.png)
