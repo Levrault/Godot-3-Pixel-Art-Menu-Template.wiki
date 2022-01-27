@@ -155,34 +155,37 @@ Friendly reminder
 
 ![setup_slider.png](./img/step_by_step/setup_slider.png)
 
-
-
 Add a new `Node` as a child of your new field, rename it to `Updater` and attach your custom `Updater` script. Check the **Updater documentation **to see what it is
-
-
 
 `tldr; an Updater will apply the properties values of the field.`
 
-
-
 ![updater.png](./img/step_by_step/updater.png)
 
-
+A filter can also be applied if you want to filter data before loading the page. Check the **filter documentation** . It pretty similar to an `Updater`.
 
 and voila
 
-
-
 To add an new fieeld, just duplicate the previous `Fieldset` and delete the `SliderField`. Add your new field scene and updater and this is it.
 
-
-
-
-
 ![final.png](./img/step_by_step/final.png)
-
-
 
 `don't forgot to setup the default focused field on navigation`
 
 ![focus_node.png](./img/step_by_step/focus_node.png)
+
+### Setup the localization
+
+Check **Translations documentation**
+
+- Create a new `.csv` inside `res://src/i18n/`.
+
+- Add the supported locale and translations
+
+```
+,en,fr
+demo.title,"This is a demo","Ceci est une demo"
+```
+
+- Open `Project > Project Settings... > Localization`
+
+- Add your new file

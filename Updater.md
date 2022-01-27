@@ -1,6 +1,14 @@
 An updater will take the dictionary `values` and apply whatever you want.
 
+- A new `Updater` should extend the `Updater.gd` script
 
+- It should be a child of a Field node
+
+- Create a `Node` , rename it to `Updater` and assign your script to it
+
+- Code the apply function
+
+![updater.png](./img/step_by_step/updater.png)
 
 e.g.
 
@@ -9,18 +17,12 @@ extends Updater
 
 
 func apply(properties: Dictionary, trigger_callback_action := true) -> void:
-	# display
-	OS.window_size = Vector2(
-		properties["display/window/size/test_width"], properties["display/window/size/test_height"]
-	)
-	OS.center_window()
+    # display
+    OS.window_size = Vector2(
+        properties["display/window/size/test_width"], properties["display/window/size/test_height"]
+    )
+    OS.center_window()
 
-	if owner.is_current_route and trigger_callback_action:
-		$ConfirmFieldValueDialog.show()
+    if owner.is_current_route and trigger_callback_action:
+        $ConfirmFieldValueDialog.show()
 ```
-
-
-
-## How to create a new updater
-
-Create a new script that extend Updater. Code what needs to be applied on the `apply` function.
