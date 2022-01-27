@@ -1,4 +1,5 @@
 ## Filter
+
 An `Filter`  will changes the available options for a Field
 
 - A new `Field` should extend the `Field.gd` script
@@ -15,6 +16,27 @@ e.g. ResolutionFilter.gd
 
 ```python
 extends Filter
+
+
+func apply(options: Array) -> Array:
+    #    get screen ratio
+    var screen_size := OS.get_screen_size()
+    var screen_ratio := screen_size.x / screen_size.y
+    var result := []
+    for option in options:
+        if option.ratio.empty():
+            result.append(option)
+            continue
+
+        var ratio_arr = option.ratio.rsplit(":")
+        var ratio = float(ratio_arr[0]) / float(ratio_arr[1])
+        if ratio != screen_ratio:
+            continue
+
+        result.append(option)
+
+    return result
+```
 
 ## Updater
 An updater will take the dictionary `values` and apply whatever you want.
@@ -44,24 +66,4 @@ func apply(properties: Dictionary, trigger_callback_action := true) -> void:
 
     if owner.is_current_route and trigger_callback_action:
         $ConfirmFieldValueDialog.show()
-```
-
-func apply(options: Array) -> Array:
-    #    get screen ratio
-    var screen_size := OS.get_screen_size()
-    var screen_ratio := screen_size.x / screen_size.y
-    var result := []
-    for option in options:
-        if option.ratio.empty():
-            result.append(option)
-            continue
-
-        var ratio_arr = option.ratio.rsplit(":")
-        var ratio = float(ratio_arr[0]) / float(ratio_arr[1])
-        if ratio != screen_ratio:
-            continue
-
-        result.append(option)
-
-    return result
 ```
