@@ -1,3 +1,6 @@
+All fields need to have at least a [Updater](https://github.com/Levrault/Godot-Menu-Template/wiki/Filter-and-Updater#updater) to works
+It can also have an optional [Filter](https://github.com/Levrault/Godot-Menu-Template/wiki/Filter-and-Updater#filter)
+
 ## Hlist
 
 A horizontal carousel that will display the selected data. 
