@@ -4,7 +4,7 @@ The template contains two mains binding feature
 
 - Rebind for any gamepad  
 
-Both system have their own separator code to be easier remove or add. Yes, it means a little bit of code duplication but it was the best approach at the moment.  
+Both systems have their own codebase to be easily added or removed to a project. Yes, it means a little bit of code duplication but it was the best approach at the moment.  
 
 ## Keyboard
 
@@ -34,9 +34,7 @@ slot_3 = { "default" : "KEY_3", "alt": "" }
 slot_4 = { "default" : "", "alt": "" }
 ```
 
-You can add any action you want. Just keep in mind that the current system does NOT support combinaison. Only a default action and a alternative key. 
-
-Every alternative scheme like `azerty`, `drovak` of whatever layout you want to support, just be sure that all action are there.
+You can add any action you want except combination, it's **NOT** supported. Every action can have two binding, default and alt. Every alternative scheme should have all actions listed.
 
 ### Add a new keyMapField
 
@@ -86,9 +84,9 @@ alt = {
 }
 ```
 
-You can add any action you want. Just keep in mind that the current system does NOT support combinaison. Only a default input can be set for gamepads.
+You can add any action you want except combination, it's **NOT** supported. Only a default input can be set for gamepads.
 
-Don't forgot to create a `HlistField` to let the user select the best scheme for his needs
+Don't forget to create a `HlistField` to let the user select the best scheme for his needs
 
 ```yaml
 ;hlist
@@ -118,11 +116,11 @@ gamepad_layout = {
 
 ### Managing a custom gamepad scheme
 
-In the previous `HlistField` config, there is a custom key. This key will load the custom config set by the user and saved inside the user config. 
+In the previous `HlistField` config, there is a custom key. This key will load the custom config set by the user and saved it inside the user config. 
 
 - When selected by the user, the system will set and load the futur custom config
 
-- By default, if the user has never change the custom config, the default scheme will serve as template
+- By default, if the user has never changed the custom config, the default scheme will serve as a template
 
 Check `res://src/UI/Settings/Page/GamepadLayoutSettingsPage.tscn` to see how the template project manage it
 
