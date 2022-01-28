@@ -6,12 +6,12 @@ The code has been produced by following the official [GDScript style guide](http
 
 ## Event bus
 
-For all my global signals, I put them in the `Events.gd` script. Beside some local one (field, navigation), their are pretty much all in there. Check this article to learn more about [Event bus pattern](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/event-bus/) by GDquest
+Almost all signals are inside `Events.gd` autoload script using the Event bus design pattern. Besides some exceptions like field signals, the signal bus should be prioritized. Check this article to learn more about [Event bus pattern](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/event-bus/) by GDquest
 
 ## Decouple systems
 
-I try to make all my sub-system, small and reusable or at least just small to make it easir to maintains. Check the [decouple systems](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/decouple-systems/) guide by GDquest
+Decouple systems improve reusability and maintainability. Check the [decouple systems](https://www.gdquest.com/docs/guidelines/best-practices/godot-gdscript/decouple-systems/) guide by GDquest
 
 ## Code documentation
 
-All inner documentation has been created with GDquest's [docs maker](https://github.com/GDQuest/gdscript-docs-maker) script
+All inner documentation has been created to be use with GDquest's [docs maker](https://github.com/GDQuest/gdscript-docs-maker) script
