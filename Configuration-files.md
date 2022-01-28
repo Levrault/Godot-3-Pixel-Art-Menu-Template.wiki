@@ -1,12 +1,9 @@
 All configuration files are in the `engine` folder
 
 
-
 ## Engine.cfg and override
 
-Contains all configurable fields and their callback action 
-
-
+Contains all fields data and how they gonna be applied to the engine with `value.properties`
 
 e.g. `Video > anisotropic_filter_level` with all the available anisotropic options and wich properties it will impact.
 
@@ -51,20 +48,14 @@ anisotropic_filter_level = {
 ```
 
 
-
 ## Keylist.cfg
 
-Contains all global scope key related constant `keylist`, `KeyModifierMask`, `ButtonList` and `joystickList`
-
-
-
-See [@GlobalScope documentation](https://docs.godotengine.org/en/3.4/classes/class_@globalscope.html)
-
+Parsed data from Godot's [@GlobalScope documentation](https://docs.godotengine.org/en/3.4/classes/class_@globalscope.html). Ensure that all constants from `keylist`, `KeyModifierMask`, `ButtonList` and `joystickList` are easier to access from the content file and can be used in code with a dictionary. 
 
 
 ## keyboard.cfg
 
-contains all differents key input for every supported keyboard layout (qwerty, azerty)
+Contains all key inputs schemes for the in-game gameplay for every supported keyboard layout (qwerty, azerty). This is where you map your actions and keys.
 
 e.g.
 
@@ -87,11 +78,9 @@ slot_4 = { "default" : "", "alt": "" }
 ```
 
 
-
 ## keyboard_ui.cfg
 
-contains all differents ui  key input for every supported keyboard layout (qwerty, azerty)
-
+Contains all key inputs schemes for the UI navigation for every supported keyboard layout (qwerty, azerty).
 
 
 e.g.
@@ -109,7 +98,7 @@ ui_reset_to_default = [ "KEY_F" ]
 
 ## Gamepad.cfg
 
-Contains all gamepad scheme
+Contains all gamepad inputs schemes for the in-game gameplay for every supported gamepad layout (nintendo, xbox, dualshock). This is where you map your actions and keys.
 
 e.g.
 
