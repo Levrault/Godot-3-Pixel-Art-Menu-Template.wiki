@@ -1,10 +1,10 @@
-Here a quick step by step guide to create a new page settings with fields
+This is a step by step guide to creates a new user interface with fields
 
 ## Setting up a new scene
 
 Create a new Inherited scene based on SettingsPageTemplate by cliquing on `Scene > New Inherited Scene` and select `res://src/UI/Settings/SettingsPageTemplate.tscn`
 
-Find a new signifiant name for your name and save it inside `res://src/UI/Settings/Page/`
+Naame it and save it inside `res://src/UI/Settings/Page/`
 
 ![name_inherited_scene.png](./img/step_by_step/name_inherited_scene.png)
 
@@ -30,11 +30,11 @@ Setting it up to navigate to your new scene. Check Interface **layout and naviga
 
 ## Prepare engine.cfg
 
-Before going further, just check the **Configuration-files documentation** to have a better understanging of `engine.cfg`
+Before going further, just check the **Configuration-files documentation** to have a better understanding of `engine.cfg`
 
-`tldr; Add all your field (with an unique id) inside a section and setup all the options.`
+`tldr; Add all your field with a unique name inside a section and don't forgot to set up all the options.`
 
-Here a quick mock up of how to create all 4 availables fields. Check the **Fields documentation** to have a more informations.
+Here is a quick mock-up of how to create all 4 available fields. Check the **Fields documentation** to have more informations.
 
 ```yaml
 [demo]
@@ -101,7 +101,7 @@ hlist = {
 }
 ```
 
-If you think the content will not fit the screen height, add a the scene `ScrollContent.tscn` inside the content container. Create a new `VBoxContainer` where your gonna add all your new fields.
+If you think the content will not fit the screen height, add the scene `ScrollContent.tscn` inside the content container. Create a new `VBoxContainer` where your gonna add all your new fields.
 
 Set `VBoxContainer` 's horizontal size flags to `Fill` and `Expand`
 
@@ -115,7 +115,7 @@ Check the **Form node documentation** to know more.
 
 - Engine file section: Section of engine.cfg
 
-- Section title: Used by reset to default to show a custom reset to default dialog
+- Section title: Used by reset to default to showing a custom reset to default popup
 
 ![form.png](./img/step_by_step/form.png)
 
@@ -125,9 +125,9 @@ Instanciate a new `res://src/UI/Settings/Fields/FieldSet.tscn` as a child of `Vb
 
 ![new_fieldset.png](./img/step_by_step/new_fieldset.png)
 
-`To make it easier to maintains, I always name my Fieldset, the same name as my field. My field is named based on the engine.cfg key`
+`To make it easier to maintain, I always name my Fieldset, the same name as my field. My field is named based on the engine.cfg key`
 
-Right click on the Fieldset and make his children editable
+Right-click on the Fieldset and make his children editable
 
 ![fieldset_editable_children.png](./img/step_by_step/fieldset_editable_children.png)
 
@@ -135,9 +135,9 @@ Right click on the Fieldset and make his children editable
 
 ## Add a new field
 
-Let's said we want to add a new slider (it's the same for every other fields)
+Let's say we want to add a new slider (it's the same for every other field)
 
-Add a new label as child of `Fieldset > FieldContainer`. Set his horizontal size flags to `Fill` and `Expand`. Wrote the futur field name or his associated translation key.
+Add a new label as a child of `Fieldset > FieldContainer`. Set his horizontal size flags to `Fill` and `Expand`. Wrote the future field name or his associated translation key.
 
 ![label_params.png](./img/step_by_step/label_params.png)
 
@@ -145,13 +145,13 @@ Instanciate a new `res://src/UI/Settings/Fields/SliderField.tscn` as child of `F
 
 ![new_slider_field.png](./img/step_by_step/new_slider_field.png)
 
-Now setup all the exported variables
+Now set up all the exported variables
 
 Friendly reminder
 
-- `key` should be same as the one in `engine.cfg`, the name of the field
+- `key` should be the same as the one in `engine.cfg`, the name of the field
 
-- `description` the accessible description, because sometime, the user doesn't have the background to understand some settings
+- `description` is the accessible description, because sometimes, the user doesn't have the background to understand some settings
 
 ![setup_slider.png](./img/step_by_step/setup_slider.png)
 
@@ -161,15 +161,15 @@ Add a new `Node` as a child of your new field, rename it to `Updater` and attach
 
 ![updater.png](./img/step_by_step/updater.png)
 
-A filter can also be applied if you want to filter data before loading the page. Check the **filter documentation** . It pretty similar to an `Updater`.
+A filter can also be applied if you want to filter data before loading the page. Check the **filter documentation**. It's pretty similar to an `Updater`.
 
 and voila
 
-To add an new fieeld, just duplicate the previous `Fieldset` and delete the `SliderField`. Add your new field scene and updater and this is it.
+To add a new field, just duplicate the previous `Fieldset` and delete the `SliderField`. Add your new field scene and updater and this is it.
 
 ![final.png](./img/step_by_step/final.png)
 
-`don't forgot to setup the default focused field on navigation`
+`don't forget to set up the default focused field on navigation`
 
 ![focus_node.png](./img/step_by_step/focus_node.png)
 
