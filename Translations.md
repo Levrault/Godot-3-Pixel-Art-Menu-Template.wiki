@@ -2,11 +2,11 @@ The whole translation system use [Godot's translation server system](https://doc
 
 All the `.csv` are located in the folder `res://src/i18n/`.
 
-It has been divided by interface to make a more modulable interface system. It can also prevent conflicts while multiples devs works on the UI.
+CSV file should be divided by interface. It prevents conflicts when multiple devs work on the UI translations. Feel free to use only one if you want.
 
 
 
-`At the first boot, the UI will match os language or english if not supported`
+`At the first boot, the UI will match os language or English if not supported`
 
 
 
