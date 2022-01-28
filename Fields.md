@@ -1,9 +1,11 @@
-All fields need to have at least a [Updater](https://github.com/Levrault/Godot-Menu-Template/wiki/Filter-and-Updater#updater) to works
-It can also have an optional [Filter](https://github.com/Levrault/Godot-Menu-Template/wiki/Filter-and-Updater#filter)
+Fields are made to be used with 
+- An [Updater](https://github.com/Levrault/Godot-Menu-Template/wiki/Filter-and-Updater#updater), required for every field, **won't works without it**
+- An [Filter](https://github.com/Levrault/Godot-Menu-Template/wiki/Filter-and-Updater#filter), optional
+
 
 ## Hlist
 
-A horizontal carousel that will display the selected data. 
+A horizontal carousel. Display the selected saved data, save on change.
 
 ![hlist.png](./img/fields/hlist.png)
 
@@ -29,7 +31,7 @@ hlist = {
 
 ## Slider
 
-A slider value to manage float and int value
+Should be use to manage float and int value, auto-save with a debounce of 250ms.
 
 ![slider.png](./img/fields/slider.png)
 
@@ -45,11 +47,11 @@ slider = {
 
 ## Dropdown
 
-Use  for more impactfull user choise like changing resolution or language. Those choise have a direct impact on the user. Usualy comme with an updater that display a confirmation dialog
+A simple dropdown list. Should be used for actions that have a direct impact on the visual. 
+- Can be used with a confirmation popup (with an updater) for fields like resolution, window mode
+- Can be used without a confirmation popup like change the UI's language 
 
 ![dropdown.png](./img/fields/dropdown.png)
-
-
 
 ```yaml
 ;dropdown
@@ -73,10 +75,10 @@ dropdown = {
 
 ## Checkbox
 
-Simple true/false value
+Manage boolean value.
+Use constant string `checked` and `unchecked`
 
 ![checkbox.png](./img/fields/checkbox.png)
-
 
 
 ```yaml
