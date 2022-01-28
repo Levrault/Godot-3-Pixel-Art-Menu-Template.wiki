@@ -1,6 +1,6 @@
-Still to offer the most accessible user to every user, the template will 
+Still, to offer the most accessible user to every user, the template will 
 
-- detect the current keyboard layout (if the layout is not supported, the qwerty scheme will be use)
+- detect the current keyboard layout (if the layout is not supported, the qwerty scheme will be used)
 
 - Change the navigation input to match the current layout
 
