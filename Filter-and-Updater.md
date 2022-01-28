@@ -1,12 +1,12 @@
 ## Filter
 
-An `Filter`  will changes the available options for a Field
+A `Filter` will changes the available options for a Field
 
 - A new `Field` should extend the `Field.gd` script
 
 - It should be a child of a Field node
 
-- Create a `Node` , rename it to `Filter` and assign your script to it
+- Create a `Node`, rename it to `Filter` and assign your script to it
 
 - Code the apply function
 
@@ -39,13 +39,13 @@ func apply(options: Array) -> Array:
 ```
 
 ## Updater
-An updater will take the dictionary `values` and apply whatever you want.
+An `Updater` will take the dictionary `values` and apply whatever you want.
 
 - A new `Updater` should extend the `Updater.gd` script
 
 - It should be a child of a Field node
 
-- Create a `Node` , rename it to `Updater` and assign your script to it
+- Create a `Node`, rename it to `Updater` and assign your script to it
 
 - Code the apply function
 
