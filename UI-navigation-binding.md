@@ -1,4 +1,6 @@
-Still, to offer the most accessible user to every user, the template will 
+## Keyboard
+
+`keyboard_ui.cfg` is used to remap keyboard UI shortcut for all different latin keyboard variants.
 
 - detect the current keyboard layout (if the layout is not supported, the qwerty scheme will be used)
 
@@ -23,5 +25,4 @@ ui_reset_to_default = [ "KEY_F" ]
 ```
 
 Check `res://src/engine/keylist.cfg` to check all the available global constant
-
 
