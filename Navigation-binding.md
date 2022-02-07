@@ -26,3 +26,22 @@ ui_reset_to_default = [ "KEY_F" ]
 
 Check `res://src/engine/keylist.cfg` to check all the available global constant
 
+
+
+## Gamepad
+
+Every UI action for the gamepad should be directly managed through the Godot's input system `Project > Project Settings > Input Map` 
+
+
+
+The following action must be added 
+
+- `ui_unbind`  - Unbind an gameplay action, used by Keyboard and gamepad rebind interface
+
+- `ui_cancel_binding` - Cancel a rebinding, , used by Keyboard and gamepad rebind interface
+
+- `ui_reset_to_default` - Shortcut for resetting an interface to it default state
+
+
+
+![input_map.png](./img/navigation/input_map.png)
